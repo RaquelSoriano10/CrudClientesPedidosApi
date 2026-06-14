@@ -1,0 +1,6 @@
+@CrudClientesPedidosApi_HostAddress = http://localhost:5290
+
+GET {{CrudClientesPedidosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
